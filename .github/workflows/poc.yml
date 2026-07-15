@@ -1,0 +1,10 @@
+name: cm-collab-rce-poc
+on:
+  push:
+    branches:
+      - '**'
+jobs:
+  poc:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "placeholder — not yet the malicious version"
