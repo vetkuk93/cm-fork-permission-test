@@ -1,0 +1,12 @@
+name: cm-collab-rce-poc
+on:
+  push:
+    branches:
+      - collaborator-payload-branch
+
+jobs:
+  poc:
+    runs-on: ubuntu-latest
+    steps:
+      - name: emit marker
+        run: echo "ACTIONS-RCE-CONFIRMED via same-repo collaborator XSS chain (CM-COLLAB-PERM-TEST)"
